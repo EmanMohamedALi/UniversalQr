@@ -1,0 +1,14 @@
+<suite name="Parallel Test Suite" parallel="tests" threadcount="2">
+         <test name="Test 1">
+ <classes>
+     <class name="TestCases.GenerateQr"/>
+    </classes>
+ </test>
+
+    <test name="Test 3">
+        <classes>
+            <class name="TestCases.MerchantQr"/>
+        </classes>
+    </test>
+
+</suite>
